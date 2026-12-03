@@ -1,0 +1,132 @@
+{
+  "terminal": false,
+  "next": {
+    "Регистрация заявки": {
+      "terminal": false,
+      "next": {
+        "Первичная проверка": {
+          "terminal": false,
+          "next": {
+            "Согласование руководителем": {
+              "terminal": false,
+              "next": {
+                "Доработка заявки": {
+                  "terminal": false,
+                  "next": {
+                    "Первичная проверка": {
+                      "terminal": false,
+                      "next": {
+                        "Согласование руководителем": {
+                          "terminal": false,
+                          "next": {
+                            "Доработка заявки": {
+                              "terminal": false,
+                              "next": {
+                                "Первичная проверка": {
+                                  "terminal": false,
+                                  "next": {
+                                    "Согласование руководителем": {
+                                      "terminal": false,
+                                      "next": {
+                                        "Проверка бюджета": {
+                                          "terminal": false,
+                                          "next": {
+                                            "Исполнение закупки": {
+                                              "terminal": false,
+                                              "next": {
+                                                "Заявка выполнена": {
+                                                  "terminal": true,
+                                                  "next": {}
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "Проверка бюджета": {
+                              "terminal": false,
+                              "next": {
+                                "Исполнение закупки": {
+                                  "terminal": false,
+                                  "next": {
+                                    "Заявка выполнена": {
+                                      "terminal": true,
+                                      "next": {}
+                                    }
+                                  }
+                                },
+                                "Дополнительное согласование": {
+                                  "terminal": false,
+                                  "next": {
+                                    "Исполнение закупки": {
+                                      "terminal": false,
+                                      "next": {
+                                        "Заявка выполнена": {
+                                          "terminal": true,
+                                          "next": {}
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "Заявка отменена": {
+                  "terminal": true,
+                  "next": {}
+                },
+                "Проверка бюджета": {
+                  "terminal": false,
+                  "next": {
+                    "Исполнение закупки": {
+                      "terminal": false,
+                      "next": {
+                        "Заявка выполнена": {
+                          "terminal": true,
+                          "next": {}
+                        }
+                      }
+                    },
+                    "Дополнительное согласование": {
+                      "terminal": false,
+                      "next": {
+                        "Исполнение закупки": {
+                          "terminal": false,
+                          "next": {
+                            "Заявка выполнена": {
+                              "terminal": true,
+                              "next": {}
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "Заявка отклонена": {
+                  "terminal": true,
+                  "next": {}
+                }
+              }
+            },
+            "Заявка отклонена": {
+              "terminal": true,
+              "next": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

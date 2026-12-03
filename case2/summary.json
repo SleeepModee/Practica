@@ -1,0 +1,457 @@
+{
+  "events": 6508,
+  "cases": 1000,
+  "activities": 10,
+  "human_events": 4508,
+  "variants": [
+    {
+      "Variant": "V1",
+      "Route": "Регистрация заявки > Первичная проверка > Согласование руководителем > Проверка бюджета > Исполнение закупки > Заявка выполнена",
+      "NumberOfCases": 567,
+      "Share": "0.567000",
+      "Description": "Прямой маршрут без возвратов",
+      "Result": "fulfilled",
+      "ReturnCount": 0,
+      "ExtraApproval": false,
+      "ExampleProcessInstanceId": "00f3e3a0-9d7d-5eac-98a9-b605b6893e61",
+      "Actions": [
+        "Регистрация заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Проверка бюджета",
+        "Исполнение закупки",
+        "Заявка выполнена"
+      ]
+    },
+    {
+      "Variant": "V2",
+      "Route": "Регистрация заявки > Первичная проверка > Согласование руководителем > Проверка бюджета > Дополнительное согласование > Исполнение закупки > Заявка выполнена",
+      "NumberOfCases": 188,
+      "Share": "0.188000",
+      "Description": "Дополнительное согласование без возвратов",
+      "Result": "fulfilled",
+      "ReturnCount": 0,
+      "ExtraApproval": true,
+      "ExampleProcessInstanceId": "01ae1813-1d99-5524-8f81-77ad5452c33e",
+      "Actions": [
+        "Регистрация заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Проверка бюджета",
+        "Дополнительное согласование",
+        "Исполнение закупки",
+        "Заявка выполнена"
+      ]
+    },
+    {
+      "Variant": "V3",
+      "Route": "Регистрация заявки > Первичная проверка > Согласование руководителем > Доработка заявки > Первичная проверка > Согласование руководителем > Проверка бюджета > Исполнение закупки > Заявка выполнена",
+      "NumberOfCases": 117,
+      "Share": "0.117000",
+      "Description": "Один возврат",
+      "Result": "fulfilled",
+      "ReturnCount": 1,
+      "ExtraApproval": false,
+      "ExampleProcessInstanceId": "015bf5dd-d3b4-5b89-8814-7ca369f74e92",
+      "Actions": [
+        "Регистрация заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Доработка заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Проверка бюджета",
+        "Исполнение закупки",
+        "Заявка выполнена"
+      ]
+    },
+    {
+      "Variant": "V4",
+      "Route": "Регистрация заявки > Первичная проверка > Заявка отклонена",
+      "NumberOfCases": 45,
+      "Share": "0.045000",
+      "Description": "Отказ на первичной проверке",
+      "Result": "rejected",
+      "ReturnCount": 0,
+      "ExtraApproval": false,
+      "ExampleProcessInstanceId": "08a60c66-22dd-5cf8-90dd-71ba3d53f349",
+      "Actions": [
+        "Регистрация заявки",
+        "Первичная проверка",
+        "Заявка отклонена"
+      ]
+    },
+    {
+      "Variant": "V5",
+      "Route": "Регистрация заявки > Первичная проверка > Согласование руководителем > Заявка отменена",
+      "NumberOfCases": 26,
+      "Share": "0.026000",
+      "Description": "Отмена руководителем",
+      "Result": "cancelled",
+      "ReturnCount": 0,
+      "ExtraApproval": false,
+      "ExampleProcessInstanceId": "00e3854b-efb6-59c7-ac6a-c85643843db1",
+      "Actions": [
+        "Регистрация заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Заявка отменена"
+      ]
+    },
+    {
+      "Variant": "V6",
+      "Route": "Регистрация заявки > Первичная проверка > Согласование руководителем > Доработка заявки > Первичная проверка > Согласование руководителем > Проверка бюджета > Дополнительное согласование > Исполнение закупки > Заявка выполнена",
+      "NumberOfCases": 21,
+      "Share": "0.021000",
+      "Description": "Один возврат и дополнительное согласование",
+      "Result": "fulfilled",
+      "ReturnCount": 1,
+      "ExtraApproval": true,
+      "ExampleProcessInstanceId": "055f6c87-61a2-52aa-86ec-940480c96dcd",
+      "Actions": [
+        "Регистрация заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Доработка заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Проверка бюджета",
+        "Дополнительное согласование",
+        "Исполнение закупки",
+        "Заявка выполнена"
+      ]
+    },
+    {
+      "Variant": "V7",
+      "Route": "Регистрация заявки > Первичная проверка > Согласование руководителем > Доработка заявки > Первичная проверка > Согласование руководителем > Доработка заявки > Первичная проверка > Согласование руководителем > Проверка бюджета > Исполнение закупки > Заявка выполнена",
+      "NumberOfCases": 18,
+      "Share": "0.018000",
+      "Description": "Возвратов: 2",
+      "Result": "fulfilled",
+      "ReturnCount": 2,
+      "ExtraApproval": false,
+      "ExampleProcessInstanceId": "009608ae-1567-584a-b67a-c7ec60ec587d",
+      "Actions": [
+        "Регистрация заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Доработка заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Доработка заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Проверка бюджета",
+        "Исполнение закупки",
+        "Заявка выполнена"
+      ]
+    },
+    {
+      "Variant": "V8",
+      "Route": "Регистрация заявки > Первичная проверка > Согласование руководителем > Заявка отклонена",
+      "NumberOfCases": 18,
+      "Share": "0.018000",
+      "Description": "Отказ руководителя",
+      "Result": "rejected",
+      "ReturnCount": 0,
+      "ExtraApproval": false,
+      "ExampleProcessInstanceId": "02bf4e3d-60b1-5713-9886-43fa49c67001",
+      "Actions": [
+        "Регистрация заявки",
+        "Первичная проверка",
+        "Согласование руководителем",
+        "Заявка отклонена"
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "SourceActivity": "Дополнительное согласование",
+      "TargetActivity": "Исполнение закупки",
+      "Occurrences": 209,
+      "NumberOfCases": 209,
+      "SourceResults": "accept:209"
+    },
+    {
+      "SourceActivity": "Доработка заявки",
+      "TargetActivity": "Первичная проверка",
+      "Occurrences": 174,
+      "NumberOfCases": 156,
+      "SourceResults": "accept:174"
+    },
+    {
+      "SourceActivity": "Исполнение закупки",
+      "TargetActivity": "Заявка выполнена",
+      "Occurrences": 911,
+      "NumberOfCases": 911,
+      "SourceResults": "accept:911"
+    },
+    {
+      "SourceActivity": "Первичная проверка",
+      "TargetActivity": "Заявка отклонена",
+      "Occurrences": 45,
+      "NumberOfCases": 45,
+      "SourceResults": "reject:45"
+    },
+    {
+      "SourceActivity": "Первичная проверка",
+      "TargetActivity": "Согласование руководителем",
+      "Occurrences": 1129,
+      "NumberOfCases": 955,
+      "SourceResults": "accept:1129"
+    },
+    {
+      "SourceActivity": "Проверка бюджета",
+      "TargetActivity": "Дополнительное согласование",
+      "Occurrences": 209,
+      "NumberOfCases": 209,
+      "SourceResults": "accept:209"
+    },
+    {
+      "SourceActivity": "Проверка бюджета",
+      "TargetActivity": "Исполнение закупки",
+      "Occurrences": 702,
+      "NumberOfCases": 702,
+      "SourceResults": "accept:702"
+    },
+    {
+      "SourceActivity": "Регистрация заявки",
+      "TargetActivity": "Первичная проверка",
+      "Occurrences": 1000,
+      "NumberOfCases": 1000,
+      "SourceResults": "(empty):1000"
+    },
+    {
+      "SourceActivity": "Согласование руководителем",
+      "TargetActivity": "Доработка заявки",
+      "Occurrences": 174,
+      "NumberOfCases": 156,
+      "SourceResults": "return:174"
+    },
+    {
+      "SourceActivity": "Согласование руководителем",
+      "TargetActivity": "Заявка отклонена",
+      "Occurrences": 18,
+      "NumberOfCases": 18,
+      "SourceResults": "reject:18"
+    },
+    {
+      "SourceActivity": "Согласование руководителем",
+      "TargetActivity": "Заявка отменена",
+      "Occurrences": 26,
+      "NumberOfCases": 26,
+      "SourceResults": "cancel:26"
+    },
+    {
+      "SourceActivity": "Согласование руководителем",
+      "TargetActivity": "Проверка бюджета",
+      "Occurrences": 911,
+      "NumberOfCases": 911,
+      "SourceResults": "accept:911"
+    }
+  ],
+  "activity_counts": [
+    {
+      "ActivityName": "Регистрация заявки",
+      "Events": 1000,
+      "NumberOfCases": 1000,
+      "Roles": "system"
+    },
+    {
+      "ActivityName": "Первичная проверка",
+      "Events": 1174,
+      "NumberOfCases": 1000,
+      "Roles": "specialist"
+    },
+    {
+      "ActivityName": "Согласование руководителем",
+      "Events": 1129,
+      "NumberOfCases": 955,
+      "Roles": "manager"
+    },
+    {
+      "ActivityName": "Доработка заявки",
+      "Events": 174,
+      "NumberOfCases": 156,
+      "Roles": "requester"
+    },
+    {
+      "ActivityName": "Проверка бюджета",
+      "Events": 911,
+      "NumberOfCases": 911,
+      "Roles": "finance"
+    },
+    {
+      "ActivityName": "Дополнительное согласование",
+      "Events": 209,
+      "NumberOfCases": 209,
+      "Roles": "director"
+    },
+    {
+      "ActivityName": "Исполнение закупки",
+      "Events": 911,
+      "NumberOfCases": 911,
+      "Roles": "procurement"
+    },
+    {
+      "ActivityName": "Заявка выполнена",
+      "Events": 911,
+      "NumberOfCases": 911,
+      "Roles": "system"
+    },
+    {
+      "ActivityName": "Заявка отклонена",
+      "Events": 63,
+      "NumberOfCases": 63,
+      "Roles": "system"
+    },
+    {
+      "ActivityName": "Заявка отменена",
+      "Events": 26,
+      "NumberOfCases": 26,
+      "Roles": "system"
+    }
+  ],
+  "outcomes": {
+    "fulfilled": 911,
+    "cancelled": 26,
+    "rejected": 63
+  },
+  "return_distribution": {
+    "0": 844,
+    "1": 138,
+    "2": 18
+  },
+  "source_time_min": "2026-01-12T13:33:14+03:00",
+  "source_time_max": "2026-07-08T16:46:02+03:00",
+  "checks": {
+    "duplicate_event_ids": 0,
+    "duplicate_event_rows": 0,
+    "bad_indices": 0,
+    "backwards_time": 0,
+    "bad_boundaries": 0,
+    "context_changes": 0,
+    "unexpected_event_types": 0,
+    "missing_human_executor_or_task": 0,
+    "bad_technical_fields": 0,
+    "invalid_end_result": 0,
+    "human_outside_work_calendar": 0,
+    "duplicate_task_ids": 0,
+    "ambiguous_activity_ids": 0,
+    "ambiguous_activity_names": 0
+  },
+  "source_sha256": "9176e884c2dcf43e9edad276620d69df32d953c60c805e3aaf848eeb0709e004",
+  "python": "3.12.16",
+  "conditional_extra": {
+    "eligible_successful_cases": 911,
+    "with_extra": 209,
+    "without_extra": 702,
+    "max_amount_without_extra": "149743.41",
+    "min_amount_with_extra": "150614.59",
+    "separated_by_amount": true
+  },
+  "result_conditioned_transitions": [
+    {
+      "SourceActivity": "Дополнительное согласование",
+      "SourceResult": "accept",
+      "Targets": {
+        "Исполнение закупки": 209
+      }
+    },
+    {
+      "SourceActivity": "Доработка заявки",
+      "SourceResult": "accept",
+      "Targets": {
+        "Первичная проверка": 174
+      }
+    },
+    {
+      "SourceActivity": "Исполнение закупки",
+      "SourceResult": "accept",
+      "Targets": {
+        "Заявка выполнена": 911
+      }
+    },
+    {
+      "SourceActivity": "Первичная проверка",
+      "SourceResult": "accept",
+      "Targets": {
+        "Согласование руководителем": 1129
+      }
+    },
+    {
+      "SourceActivity": "Первичная проверка",
+      "SourceResult": "reject",
+      "Targets": {
+        "Заявка отклонена": 45
+      }
+    },
+    {
+      "SourceActivity": "Проверка бюджета",
+      "SourceResult": "accept",
+      "Targets": {
+        "Исполнение закупки": 702,
+        "Дополнительное согласование": 209
+      }
+    },
+    {
+      "SourceActivity": "Регистрация заявки",
+      "SourceResult": "",
+      "Targets": {
+        "Первичная проверка": 1000
+      }
+    },
+    {
+      "SourceActivity": "Согласование руководителем",
+      "SourceResult": "accept",
+      "Targets": {
+        "Проверка бюджета": 911
+      }
+    },
+    {
+      "SourceActivity": "Согласование руководителем",
+      "SourceResult": "cancel",
+      "Targets": {
+        "Заявка отменена": 26
+      }
+    },
+    {
+      "SourceActivity": "Согласование руководителем",
+      "SourceResult": "reject",
+      "Targets": {
+        "Заявка отклонена": 18
+      }
+    },
+    {
+      "SourceActivity": "Согласование руководителем",
+      "SourceResult": "return",
+      "Targets": {
+        "Доработка заявки": 174
+      }
+    }
+  ],
+  "discovery_comparison": {
+    "dfg_nodes": 10,
+    "dfg_edges": 12,
+    "trie_nodes": 28,
+    "observed_complete_routes": 8,
+    "max_observed_route_length": 12,
+    "dfg_complete_routes_up_to_max_length": 15,
+    "unobserved_routes_up_to_max_length": 7,
+    "unobserved_examples": [
+      "Регистрация заявки > Первичная проверка > Согласование руководителем > Доработка заявки > Первичная проверка > Заявка отклонена",
+      "Регистрация заявки > Первичная проверка > Согласование руководителем > Доработка заявки > Первичная проверка > Согласование руководителем > Заявка отклонена",
+      "Регистрация заявки > Первичная проверка > Согласование руководителем > Доработка заявки > Первичная проверка > Согласование руководителем > Заявка отменена"
+    ],
+    "all_observed_accepted": true,
+    "unobserved_examples_rejected_by_trie": true
+  },
+  "verification": {
+    "variant_case_sum": 1000,
+    "variant_share_sum": "1.000000",
+    "direct_transition_occurrences": 5508,
+    "every_route_edge_in_dfg": true,
+    "all_source_rows_used": true,
+    "observed_models_coverage": 1.0
+  }
+}

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1080" viewBox="0 0 1400 1080"><title>Схема процесса по журналу кейса 2</title><rect width="1400" height="1080" fill="white"/>
+<text x="700" y="26" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#173A56" text-anchor="middle">Процесс закупки по журналу событий</text>
+<polyline points="700,107 700,169" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="700.00,169.00 695.72,158.87 704.28,158.87" fill="#3B5263"/>
+<rect x="732.729248046875" y="127" width="54.54150390625" height="23" fill="white"/>
+<text x="760" y="145" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">1 000</text>
+<polyline points="700,251 700,322" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="700.00,322.00 695.72,311.87 704.28,311.87" fill="#3B5263"/>
+<rect x="732.962646484375" y="271" width="114.07470703125001" height="23" fill="white"/>
+<text x="790" y="289" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">accept: 1 129</text>
+<polyline points="550,210 420,210 420,310 335,310" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="335.00,310.00 345.13,305.72 345.13,314.28" fill="#3B5263"/>
+<rect x="419.037109375" y="177" width="81.92578125" height="23" fill="white"/>
+<text x="460" y="195" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">reject: 45</text>
+<polyline points="700,408 700,489" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="700.00,489.00 695.72,478.87 704.28,478.87" fill="#3B5263"/>
+<rect x="740.051513671875" y="435" width="99.89697265625" height="23" fill="white"/>
+<text x="790" y="453" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">accept: 911</text>
+<polyline points="850,343 905,343 905,233 955,233" fill="none" stroke="#79618F" stroke-width="2.5"/>
+<polygon points="955.00,233.00 944.87,237.28 944.87,228.72" fill="#79618F"/>
+<rect x="952.890380859375" y="267" width="94.21923828125" height="23" fill="white"/>
+<text x="1000" y="285" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#79618F" text-anchor="middle">return: 174</text>
+<polyline points="955,190 850,190" fill="none" stroke="#79618F" stroke-width="2.5"/>
+<polygon points="850.00,190.00 860.13,185.72 860.13,194.28" fill="#79618F"/>
+<rect x="853.051513671875" y="152" width="99.89697265625" height="23" fill="white"/>
+<text x="903" y="170" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#79618F" text-anchor="middle">accept: 174</text>
+<polyline points="550,365 335,365" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="335.00,365.00 345.13,360.72 345.13,369.28" fill="#3B5263"/>
+<rect x="399.037109375" y="330" width="81.92578125" height="23" fill="white"/>
+<text x="440" y="348" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">reject: 18</text>
+<polyline points="850,387 955,387" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="955.00,387.00 944.87,391.28 944.87,382.72" fill="#3B5263"/>
+<rect x="858.251953125" y="350" width="89.49609375" height="23" fill="white"/>
+<text x="903" y="368" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">cancel: 26</text>
+<polyline points="700,571 700,784" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="700.00,784.00 695.72,773.87 704.28,773.87" fill="#3B5263"/>
+<rect x="727.589111328125" y="652" width="114.82177734375001" height="23" fill="white"/>
+<text x="785" y="670" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">без доп.: 702</text>
+<polyline points="850,530 1100,530 1100,640" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="1100.00,640.00 1095.72,629.87 1104.28,629.87" fill="#3B5263"/>
+<rect x="961.83203125" y="494" width="96.3359375" height="23" fill="white"/>
+<text x="1010" y="512" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">с доп.: 209</text>
+<polyline points="1100,730 1100,825 850,825" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="850.00,825.00 860.13,820.72 860.13,829.28" fill="#3B5263"/>
+<rect x="960.051513671875" y="789" width="99.89697265625" height="23" fill="white"/>
+<text x="1010" y="807" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">accept: 209</text>
+<polyline points="700,866 700,931" fill="none" stroke="#3B5263" stroke-width="2.5"/>
+<polygon points="700.00,931.00 695.72,920.87 704.28,920.87" fill="#3B5263"/>
+<rect x="740.051513671875" y="888" width="99.89697265625" height="23" fill="white"/>
+<text x="790" y="906" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#3B5263" text-anchor="middle">accept: 911</text>
+<rect x="550.0" y="33.0" width="300" height="74" rx="28" fill="#E5EEF4" stroke="#234F6D" stroke-width="2.5"/>
+<text x="700" y="53.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#234F6D" text-anchor="middle">Регистрация заявки</text>
+<text x="700" y="74.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">system</text>
+<text x="700" y="94.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#234F6D" text-anchor="middle">1000</text>
+<rect x="550.0" y="169.0" width="300" height="82" rx="9" fill="#F1F5F8" stroke="#44657D" stroke-width="2.5"/>
+<text x="700" y="193.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#44657D" text-anchor="middle">Первичная проверка</text>
+<text x="700" y="214.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">specialist</text>
+<text x="700" y="234.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#44657D" text-anchor="middle">1174</text>
+<rect x="550.0" y="322.0" width="300" height="86" rx="9" fill="#F1F5F8" stroke="#44657D" stroke-width="2.5"/>
+<text x="700" y="348.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#44657D" text-anchor="middle">Согласование руководителем</text>
+<text x="700" y="369.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">manager</text>
+<text x="700" y="389.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#44657D" text-anchor="middle">1129</text>
+<rect x="550.0" y="489.0" width="300" height="82" rx="9" fill="#F1F5F8" stroke="#44657D" stroke-width="2.5"/>
+<text x="700" y="513.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#44657D" text-anchor="middle">Проверка бюджета</text>
+<text x="700" y="534.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">finance</text>
+<text x="700" y="554.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#44657D" text-anchor="middle">911</text>
+<rect x="955.0" y="637.0" width="290" height="96" rx="9" fill="#F1F5F8" stroke="#44657D" stroke-width="2.5"/>
+<text x="1100" y="657.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#44657D" text-anchor="middle">Дополнительное</text>
+<text x="1100" y="678.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#44657D" text-anchor="middle">согласование</text>
+<text x="1100" y="699.5" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">director</text>
+<text x="1100" y="719.5" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#44657D" text-anchor="middle">209</text>
+<rect x="550.0" y="784.0" width="300" height="82" rx="9" fill="#F1F5F8" stroke="#44657D" stroke-width="2.5"/>
+<text x="700" y="808.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#44657D" text-anchor="middle">Исполнение закупки</text>
+<text x="700" y="829.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">procurement</text>
+<text x="700" y="849.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#44657D" text-anchor="middle">911</text>
+<rect x="550.0" y="931.0" width="300" height="78" rx="28" fill="#E7F2ED" stroke="#326B55" stroke-width="2.5"/>
+<text x="700" y="953.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#326B55" text-anchor="middle">Заявка выполнена</text>
+<text x="700" y="974.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">system</text>
+<text x="700" y="994.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#326B55" text-anchor="middle">911</text>
+<rect x="65.0" y="292.0" width="270" height="86" rx="28" fill="#F8EDEC" stroke="#8B4F4F" stroke-width="2.5"/>
+<text x="200" y="318.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#8B4F4F" text-anchor="middle">Заявка отклонена</text>
+<text x="200" y="339.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">system</text>
+<text x="200" y="359.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#8B4F4F" text-anchor="middle">63</text>
+<rect x="955.0" y="322.0" width="290" height="86" rx="28" fill="#F8F1E5" stroke="#8B6B38" stroke-width="2.5"/>
+<text x="1100" y="348.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#8B6B38" text-anchor="middle">Заявка отменена</text>
+<text x="1100" y="369.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">system</text>
+<text x="1100" y="389.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#8B6B38" text-anchor="middle">26</text>
+<rect x="955.0" y="169.0" width="290" height="82" rx="9" fill="#F1F5F8" stroke="#44657D" stroke-width="2.5"/>
+<text x="1100" y="193.0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#44657D" text-anchor="middle">Доработка заявки</text>
+<text x="1100" y="214.0" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#536777" text-anchor="middle">requester</text>
+<text x="1100" y="234.0" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#44657D" text-anchor="middle">174</text>
+<text x="62" y="790" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#173A56" text-anchor="start">Легенда</text>
+<text x="62" y="825" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536777" text-anchor="start">Блок - действие и его фактическая роль.</text>
+<text x="62" y="854" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536777" text-anchor="start">Внизу блока - число событий.</text>
+<text x="62" y="883" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536777" text-anchor="start">Стрелка - следующее действие.</text>
+<text x="62" y="912" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536777" text-anchor="start">У стрелки - результат и число переходов.</text>
+<text x="62" y="941" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536777" text-anchor="start">Повторные выполнения учитываются.</text>
+<text x="62" y="970" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536777" text-anchor="start">Всего: 1 000 заявок и 6 508 событий.</text>
+<text x="700" y="1054" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536777" text-anchor="middle">Наблюдаемые альтернативы. Исходные шлюзы и условия системы в журнале не заданы.</text>
+</svg>
