@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="285" viewBox="0 0 900 285">
+<rect width="900" height="285" fill="#ffffff"/>
+<g font-family="Arial,sans-serif" fill="#213547">
+<text x="24" y="32" font-size="21" font-weight="bold">Переход в полный тариф: одна группа из 18 605 аккаунтов</text>
+<text x="24" y="89" font-size="19">3 дней</text>
+<rect x="135" y="65" width="610" height="34" rx="4" fill="#e9eef2"/>
+<rect x="135" y="65" width="7.90" height="34" rx="4" fill="#277d9b"/>
+<text x="765" y="89" font-size="20">1,3%</text>
+<text x="24" y="154" font-size="19">7 дней</text>
+<rect x="135" y="130" width="610" height="34" rx="4" fill="#e9eef2"/>
+<rect x="135" y="130" width="320.79" height="34" rx="4" fill="#277d9b"/>
+<text x="765" y="154" font-size="20">52,6%</text>
+<text x="24" y="219" font-size="19">30 дней</text>
+<rect x="135" y="195" width="610" height="34" rx="4" fill="#e9eef2"/>
+<rect x="135" y="195" width="340.33" height="34" rx="4" fill="#277d9b"/>
+<text x="765" y="219" font-size="20">55,8%</text>
+<text x="24" y="272" font-size="15">Доля аккаунтов с подтверждённой полной оплатой; всем доступно 30 дней наблюдения.</text>
+</g></svg>

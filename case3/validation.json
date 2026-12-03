@@ -1,0 +1,14 @@
+{
+  "method": "Independent pandas reconstruction from supplied source CSVs; no imports from analyze_case3.py.",
+  "confirmed_payments": 69686,
+  "full_buyers": 19283,
+  "no_recorded_prior_trial": 6845,
+  "sensitivity_buyers": 14705,
+  "sensitivity_no_trial": 2471,
+  "mature30_trial_accounts": 18605,
+  "failed_at_risk_accounts": 11773,
+  "first_full_payments_within7days_after_failure": 2064,
+  "all_assertions_passed": true,
+  "log_aggregate_invariants_checked": true,
+  "incident_folders_matched_to_existing_accounts": 787
+}

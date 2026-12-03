@@ -1,0 +1,320 @@
+{
+  "scope": {
+    "nested_archives": 926,
+    "application_files": 59750,
+    "application_uncompressed_bytes": 10355459910,
+    "unique_application_files": 44921,
+    "unique_relevant_events": 2220465,
+    "duplicate_application_files": 14829,
+    "duplicate_relevant_events": 11721
+  },
+  "archive_accounts": 787,
+  "accounts_with_application_logs": 787,
+  "event_time_min": "2025-09-28 17:55:31.590877",
+  "event_time_max": "2026-09-28 19:16:23.528325",
+  "events": [
+    {
+      "Event": "REST_network_exception",
+      "UniqueEvents": 561757,
+      "IncidentAccounts": 647
+    },
+    {
+      "Event": "REST_retry",
+      "UniqueEvents": 579956,
+      "IncidentAccounts": 665
+    },
+    {
+      "Event": "WS_connect_failed",
+      "UniqueEvents": 213354,
+      "IncidentAccounts": 635
+    },
+    {
+      "Event": "WS_connected",
+      "UniqueEvents": 187812,
+      "IncidentAccounts": 786
+    },
+    {
+      "Event": "WS_failure_DNS_lookup",
+      "UniqueEvents": 161114,
+      "IncidentAccounts": 559
+    },
+    {
+      "Event": "WS_failure_HTTP_401",
+      "UniqueEvents": 14126,
+      "IncidentAccounts": 72
+    },
+    {
+      "Event": "WS_failure_TLS_handshake",
+      "UniqueEvents": 3320,
+      "IncidentAccounts": 251
+    },
+    {
+      "Event": "WS_failure_other",
+      "UniqueEvents": 6765,
+      "IncidentAccounts": 243
+    },
+    {
+      "Event": "WS_failure_other_socket",
+      "UniqueEvents": 4111,
+      "IncidentAccounts": 317
+    },
+    {
+      "Event": "WS_failure_timeout",
+      "UniqueEvents": 23918,
+      "IncidentAccounts": 496
+    },
+    {
+      "Event": "WS_reconnect_scheduled",
+      "UniqueEvents": 332760,
+      "IncidentAccounts": 721
+    },
+    {
+      "Event": "route_transition_ended",
+      "UniqueEvents": 62553,
+      "IncidentAccounts": 707
+    }
+  ],
+  "exception_classes": [
+    {
+      "ExceptionClass": "WebSocketChannelException",
+      "UniqueErrorLinesMentioningClass": 345551,
+      "IncidentAccounts": 614
+    },
+    {
+      "ExceptionClass": "SocketException",
+      "UniqueErrorLinesMentioningClass": 318394,
+      "IncidentAccounts": 582
+    },
+    {
+      "ExceptionClass": "TimeoutException",
+      "UniqueErrorLinesMentioningClass": 47663,
+      "IncidentAccounts": 559
+    },
+    {
+      "ExceptionClass": "DioException",
+      "UniqueErrorLinesMentioningClass": 42401,
+      "IncidentAccounts": 744
+    },
+    {
+      "ExceptionClass": "WebSocketException",
+      "UniqueErrorLinesMentioningClass": 18836,
+      "IncidentAccounts": 301
+    },
+    {
+      "ExceptionClass": "PlatformException",
+      "UniqueErrorLinesMentioningClass": 8722,
+      "IncidentAccounts": 82
+    },
+    {
+      "ExceptionClass": "HandshakeException",
+      "UniqueErrorLinesMentioningClass": 6369,
+      "IncidentAccounts": 251
+    },
+    {
+      "ExceptionClass": "HttpException",
+      "UniqueErrorLinesMentioningClass": 1953,
+      "IncidentAccounts": 199
+    },
+    {
+      "ExceptionClass": "ExecutionException",
+      "UniqueErrorLinesMentioningClass": 239,
+      "IncidentAccounts": 91
+    },
+    {
+      "ExceptionClass": "IOException",
+      "UniqueErrorLinesMentioningClass": 239,
+      "IncidentAccounts": 91
+    },
+    {
+      "ExceptionClass": "MissingPluginException",
+      "UniqueErrorLinesMentioningClass": 146,
+      "IncidentAccounts": 4
+    },
+    {
+      "ExceptionClass": "OAuthErrorException",
+      "UniqueErrorLinesMentioningClass": 43,
+      "IncidentAccounts": 35
+    },
+    {
+      "ExceptionClass": "OAuthUnauthorizedException",
+      "UniqueErrorLinesMentioningClass": 24,
+      "IncidentAccounts": 14
+    },
+    {
+      "ExceptionClass": "FormatException",
+      "UniqueErrorLinesMentioningClass": 15,
+      "IncidentAccounts": 8
+    },
+    {
+      "ExceptionClass": "YandexOauthTimeoutException",
+      "UniqueErrorLinesMentioningClass": 8,
+      "IncidentAccounts": 4
+    },
+    {
+      "ExceptionClass": "PathNotFoundException",
+      "UniqueErrorLinesMentioningClass": 8,
+      "IncidentAccounts": 2
+    },
+    {
+      "ExceptionClass": "ClientException",
+      "UniqueErrorLinesMentioningClass": 7,
+      "IncidentAccounts": 5
+    },
+    {
+      "ExceptionClass": "IllegalStateException",
+      "UniqueErrorLinesMentioningClass": 6,
+      "IncidentAccounts": 3
+    },
+    {
+      "ExceptionClass": "SignInWithAppleAuthorizationException",
+      "UniqueErrorLinesMentioningClass": 1,
+      "IncidentAccounts": 1
+    },
+    {
+      "ExceptionClass": "AdLoadFailedException",
+      "UniqueErrorLinesMentioningClass": 1,
+      "IncidentAccounts": 1
+    }
+  ],
+  "reconnect_delay_seconds_counts": {
+    "1": 128101,
+    "4": 27308,
+    "8": 17917,
+    "16": 14428,
+    "30": 143982,
+    "2305843009213": 1023,
+    "4611686018427": 1
+  },
+  "scheduled_attempt_number_counts": {
+    "1": 128101,
+    "2": 27308,
+    "3": 17917,
+    "4": 14428,
+    "5": 11822,
+    "6": 9413,
+    "7": 7859,
+    "8": 6889,
+    "9": 6169,
+    "10": 5602,
+    "11": 5113,
+    "12": 4711,
+    "13": 4366,
+    "14": 4065,
+    "15": 3817,
+    "16": 3607,
+    "17": 3412,
+    "18": 3259,
+    "19": 3111,
+    "20": 2949,
+    "21": 2832,
+    "22": 2721,
+    "23": 2601,
+    "24": 2488,
+    "25": 2394,
+    "26": 2303,
+    "27": 2220,
+    "28": 2140,
+    "29": 2078,
+    "30": 2002,
+    "31": 1953,
+    "32": 1903,
+    "33": 1850,
+    "34": 1789,
+    "35": 1721,
+    "36": 1647,
+    "37": 1596,
+    "38": 1556,
+    "39": 1500,
+    "40": 1454,
+    "41": 1412,
+    "42": 1374,
+    "43": 1342,
+    "44": 1306,
+    "45": 1282,
+    "46": 1251,
+    "47": 1229,
+    "48": 1199,
+    "49": 1172,
+    "50": 1151,
+    "51": 1127,
+    "52": 1105,
+    "53": 1071,
+    "54": 1049,
+    "55": 1023,
+    "56": 1
+  },
+  "at_least_3_ws_failures_within_60seconds_accounts": 525,
+  "such_failure_cluster_starts": 11418,
+  "failure_followed_by_connection_within_5minutes": 17824,
+  "accounts_with_such_recovery": 602,
+  "route_transition_first_terminal_ws_event_within_30seconds": {
+    "WS_connected": 55519,
+    "WS_connect_failed": 4810,
+    "no_terminal_event_within_30s": 2224
+  },
+  "app_version_start_lines": {
+    "2026.9.9": 15372,
+    "2026.8.19": 5631,
+    "2026.7.16": 12266,
+    "2026.4.15": 626,
+    "2026.5.14": 1451,
+    "2026.6.5": 959,
+    "2026.6.11": 1691,
+    "2026.7.7": 8168,
+    "2026.6.3": 331,
+    "2025.07.01": 116,
+    "2025.08.07": 160,
+    "2025.09.04": 192,
+    "2025.10.30": 73,
+    "2025.11.20": 213,
+    "2025.12.25": 652,
+    "2026.2.27": 346,
+    "2026.3.10": 580,
+    "2026.4.7": 497,
+    "2026.4.14": 152,
+    "2026.4.29": 271,
+    "2026.6.25": 267,
+    "2025.12.4": 124,
+    "2025.12.12": 122,
+    "2026.1.22": 283,
+    "2026.2.13": 113,
+    "2026.4.13": 61,
+    "2026.9.3": 2,
+    "2026.9.22": 15,
+    "2025.06.02": 5,
+    "2025.05.14": 3,
+    "2025.06.03": 31
+  },
+  "abnormal_scheduled_delays_over_300seconds": [
+    {
+      "DelaySeconds": 2305843009213,
+      "Attempt": 55,
+      "UniqueEvents": 1023
+    },
+    {
+      "DelaySeconds": 4611686018427,
+      "Attempt": 56,
+      "UniqueEvents": 1
+    }
+  ],
+  "accounts_with_abnormal_scheduled_delays": 184,
+  "abnormal_delay_app_versions": {
+    "2026.8.19": 113,
+    "2026.5.14": 28,
+    "2026.6.11": 147,
+    "2026.9.9": 209,
+    "2026.7.7": 143,
+    "2026.7.16": 327,
+    "2026.6.5": 35,
+    "2026.6.3": 10,
+    "not_recorded_in_file": 6,
+    "2026.6.25": 6
+  },
+  "method": "All nested archives, application *.log only. Whole-file deduplication by account and SHA256; relevant lines additionally deduplicated by account and exact line hash, including timestamp. Failure events use WebSocketService connect failed, not duplicate WebSocketClient wrappers. Clusters need >=3 failures in a rolling 60s window without an intervening observed successful connection. Client clocks are not joined to server dates.",
+  "limitations": [
+    "Incident sample is selected, not the whole active audience. Event counts are not user-session failure rates.",
+    "No raw user identifiers, network addresses, tokens or log messages are exported.",
+    "Logs do not establish that a user action caused an error. A reconnect interval is an observed sequence only.",
+    "Different app versions can log differently. Versions are not ranked by reliability."
+  ]
+}

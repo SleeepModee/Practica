@@ -1,0 +1,13 @@
+﻿Event,UniqueEvents,IncidentAccounts
+REST_network_exception,561757,647
+REST_retry,579956,665
+WS_connect_failed,213354,635
+WS_connected,187812,786
+WS_failure_DNS_lookup,161114,559
+WS_failure_HTTP_401,14126,72
+WS_failure_TLS_handshake,3320,251
+WS_failure_other,6765,243
+WS_failure_other_socket,4111,317
+WS_failure_timeout,23918,496
+WS_reconnect_scheduled,332760,721
+route_transition_ended,62553,707

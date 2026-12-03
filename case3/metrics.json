@@ -1,0 +1,528 @@
+{
+  "definitions": {
+    "payment": "orders.status=paid AND amount>0 AND at least one transactions.status=completed for order_id",
+    "payment_time": "orders.updated_at, a proxy for payment confirmation, not a transaction timestamp guarantee",
+    "full_purchase": "payment AND trial=f; zero-value grants are excluded",
+    "cutoff": "maximum orders.updated_at observed in the dump",
+    "time_policy": "naive server dates treated as UTC; aware trial markers converted to UTC. The policy is empirically checked against successful trial order times; device-local log times are not joined to server event times."
+  },
+  "sources": {
+    "users_rows": 1844880,
+    "orders_rows": 136006,
+    "order_status": {
+      "paid": 69942,
+      "failed": 53929,
+      "pending": 12135
+    },
+    "transactions_rows": 124863,
+    "transaction_status": {
+      "failed": 53927,
+      "completed": 69686,
+      "pending": 1250
+    },
+    "transaction_unknown_order_rows": 0,
+    "positive_paid_orders": 69687,
+    "zero_value_paid_orders": 255,
+    "paid_positive_without_completed_transaction": 1,
+    "completed_transactions_unique_orders": 69686,
+    "completed_orders_not_paid": 0,
+    "users_missing_for_order_accounts": 0,
+    "valid_trial_used_markers": 22197,
+    "sentinel_trial_markers": 0,
+    "user_created_min": "2024-11-21 10:15:54.434495",
+    "user_created_max": "2026-09-29 12:17:10.740451",
+    "order_created_min": "2025-04-17T12:23:38.983054",
+    "cutoff": "2026-09-29T11:42:30.500979",
+    "transaction_created_min": "2025-04-17 12:23:39.515195",
+    "transaction_updated_max": "2026-09-29 09:04:10.768271"
+  },
+  "payments": {
+    "confirmed_orders": 69686,
+    "confirmed_trial_orders": 22198,
+    "confirmed_full_orders": 47488,
+    "unique_trial_accounts": 22193,
+    "unique_full_buyers": 19283,
+    "trial_order_counts_per_account": {
+      "1": 22188,
+      "2": 5
+    }
+  },
+  "buyer_paths": {
+    "counts": {
+      "no_recorded_trial_before": 6845,
+      "paid_trial_before": 12437,
+      "marker_only_before": 1
+    },
+    "registration_to_purchase_days": {
+      "no_recorded_trial_before": {
+        "n": 2493,
+        "min": 0.0006459071412037037,
+        "p25": 1.878770266851852,
+        "median": 11.871015081331018,
+        "p75": 64.1901667759375,
+        "p90": 179.12346594625467,
+        "max": 501.5008098711458
+      },
+      "paid_trial_before": {
+        "n": 12377,
+        "min": 0.016140482488425926,
+        "p25": 2.87691066994213,
+        "median": 2.965772135821759,
+        "p75": 15.11859351355324,
+        "p90": 72.9228710859722,
+        "max": 442.28223945775466
+      },
+      "marker_only_before": {
+        "n": 1,
+        "min": 121.12345623976853,
+        "p25": 121.12345623976853,
+        "median": 121.12345623976853,
+        "p75": 121.12345623976853,
+        "p90": 121.12345623976853,
+        "max": 121.12345623976853
+      }
+    },
+    "negative_registration_intervals": 4412,
+    "sensitivity_cohort_start": "2025-06-01T00:00:00",
+    "sensitivity_cohort_counts": {
+      "no_recorded_trial_before": 2471,
+      "paid_trial_before": 12233,
+      "marker_only_before": 1
+    },
+    "sensitivity_definition": "First full payment is not before registration; registration >= 2025-06-01. This checks robustness, not complete lifetime trial history."
+  },
+  "trial_conversion": {
+    "windows": [
+      {
+        "WindowDays": 3,
+        "EligibleAccounts": 21781,
+        "ConvertedAccounts": 270,
+        "Conversion": 0.012396125063128415
+      },
+      {
+        "WindowDays": 7,
+        "EligibleAccounts": 21330,
+        "ConvertedAccounts": 11284,
+        "Conversion": 0.5290201593999062
+      },
+      {
+        "WindowDays": 30,
+        "EligibleAccounts": 18605,
+        "ConvertedAccounts": 10380,
+        "Conversion": 0.5579145391023919
+      }
+    ],
+    "monthly_mature30_cohorts": [
+      {
+        "Month": "2025-06",
+        "EligibleAccounts": 92,
+        "Converted30Days": 60,
+        "Conversion30Days": 0.6521739130434783
+      },
+      {
+        "Month": "2025-07",
+        "EligibleAccounts": 337,
+        "Converted30Days": 207,
+        "Conversion30Days": 0.6142433234421365
+      },
+      {
+        "Month": "2025-08",
+        "EligibleAccounts": 535,
+        "Converted30Days": 328,
+        "Conversion30Days": 0.6130841121495327
+      },
+      {
+        "Month": "2025-09",
+        "EligibleAccounts": 513,
+        "Converted30Days": 299,
+        "Conversion30Days": 0.5828460038986355
+      },
+      {
+        "Month": "2025-10",
+        "EligibleAccounts": 525,
+        "Converted30Days": 272,
+        "Conversion30Days": 0.518095238095238
+      },
+      {
+        "Month": "2025-11",
+        "EligibleAccounts": 921,
+        "Converted30Days": 525,
+        "Conversion30Days": 0.5700325732899023
+      },
+      {
+        "Month": "2025-12",
+        "EligibleAccounts": 1820,
+        "Converted30Days": 1003,
+        "Conversion30Days": 0.5510989010989011
+      },
+      {
+        "Month": "2026-01",
+        "EligibleAccounts": 1073,
+        "Converted30Days": 598,
+        "Conversion30Days": 0.5573159366262814
+      },
+      {
+        "Month": "2026-02",
+        "EligibleAccounts": 1330,
+        "Converted30Days": 636,
+        "Conversion30Days": 0.4781954887218045
+      },
+      {
+        "Month": "2026-03",
+        "EligibleAccounts": 2133,
+        "Converted30Days": 1267,
+        "Conversion30Days": 0.5939990623534928
+      },
+      {
+        "Month": "2026-04",
+        "EligibleAccounts": 1861,
+        "Converted30Days": 1083,
+        "Conversion30Days": 0.5819451907576572
+      },
+      {
+        "Month": "2026-05",
+        "EligibleAccounts": 2141,
+        "Converted30Days": 1075,
+        "Conversion30Days": 0.5021018215787015
+      },
+      {
+        "Month": "2026-06",
+        "EligibleAccounts": 1304,
+        "Converted30Days": 753,
+        "Conversion30Days": 0.5774539877300614
+      },
+      {
+        "Month": "2026-07",
+        "EligibleAccounts": 1806,
+        "Converted30Days": 1019,
+        "Conversion30Days": 0.5642303433001108
+      },
+      {
+        "Month": "2026-08",
+        "EligibleAccounts": 2214,
+        "Converted30Days": 1255,
+        "Conversion30Days": 0.5668473351400181
+      }
+    ],
+    "mature30_conversion_lag_days": {
+      "n": 10380,
+      "min": 0.0006947773842592592,
+      "p25": 3.0002502389872685,
+      "median": 3.000484480746528,
+      "p75": 3.000715771652199,
+      "p90": 4.535832718303244,
+      "max": 29.96185137662037
+    },
+    "mature30_lag_bins": {
+      "3-<4": 8941,
+      "4-<7": 602,
+      "7-30": 596,
+      "0-<1": 130,
+      "1-<3": 111
+    },
+    "prior_full_buyers_excluded": 145,
+    "trial_order_without_user_marker": 1,
+    "trial_markers_matching_first_order_within_one_second": 22180,
+    "marker_vs_first_trial_time_days": {
+      "n": 22192,
+      "min": 1.1967592592592592e-08,
+      "p25": 2.8773148148148147e-08,
+      "median": 3.6875e-08,
+      "p75": 4.6331018518518517e-08,
+      "p90": 5.798611111111111e-08,
+      "max": 27.932359088819442
+    },
+    "mature30_same_cohort_windows": [
+      {
+        "WindowDays": 3,
+        "EligibleAccounts": 18605,
+        "ConvertedAccounts": 241,
+        "Conversion": 0.012953507121741467
+      },
+      {
+        "WindowDays": 7,
+        "EligibleAccounts": 18605,
+        "ConvertedAccounts": 9784,
+        "Conversion": 0.5258801397473797
+      },
+      {
+        "WindowDays": 30,
+        "EligibleAccounts": 18605,
+        "ConvertedAccounts": 10380,
+        "Conversion": 0.5579145391023919
+      }
+    ],
+    "first_full_order_pre_payment_by_lag": {
+      "3-<4": {
+        "f": 8941
+      },
+      "4-<7": {
+        "f": 602
+      },
+      "7-30": {
+        "f": 596
+      },
+      "0-<1": {
+        "f": 130
+      },
+      "1-<3": {
+        "f": 111
+      }
+    }
+  },
+  "payment_recovery": {
+    "mature7_first_order_groups": [
+      {
+        "FirstOrderFinalStatus": "failed",
+        "EligibleAccounts": 11773,
+        "FullBuyers7Days": 2064,
+        "Conversion7Days": 0.17531640193663467
+      },
+      {
+        "FirstOrderFinalStatus": "paid",
+        "EligibleAccounts": 14483,
+        "FullBuyers7Days": 14482,
+        "Conversion7Days": 0.9999309535317269
+      },
+      {
+        "FirstOrderFinalStatus": "pending",
+        "EligibleAccounts": 741,
+        "FullBuyers7Days": 174,
+        "Conversion7Days": 0.23481781376518218
+      }
+    ],
+    "recovery_lag_days": {
+      "n": 2064,
+      "min": 0.0007003306828703704,
+      "p25": 0.1760878745428241,
+      "median": 0.9573402397916666,
+      "p75": 2.9588568432552083,
+      "p90": 4.11209613652662,
+      "max": 6.992585351620371
+    },
+    "by_initial_provider_id": {
+      "2": {
+        "eligible": 26722,
+        "converted7": 16645,
+        "first_final_failed": 11759
+      },
+      "3": {
+        "eligible": 87,
+        "converted7": 17,
+        "first_final_failed": 0
+      },
+      "1": {
+        "eligible": 188,
+        "converted7": 58,
+        "first_final_failed": 14
+      }
+    },
+    "failed_accounts_already_paid_before_failure_time_excluded": 998,
+    "definition_warning": "First order selected by created_at. For failed orders follow-up starts at updated_at (proxy for final failure time), excludes accounts already fully paid before that time; success must occur after it. Other statuses use created_at. These groups have different time origins and are not an experiment."
+  },
+  "shared_trial_devices": {
+    "devices_rows": 2381480,
+    "nonempty_device_identifier_rows": 1002188,
+    "known_placeholder_identifier_rows": 10,
+    "trial_accounts": 22193,
+    "trial_accounts_with_usable_identifier": 22036,
+    "trial_related_device_rows": 55766,
+    "distinct_usable_identifiers_on_trial_accounts": 6922,
+    "identifiers_with_at_least_two_trial_accounts": 726,
+    "distinct_trial_accounts_in_shared_identifiers": 20063,
+    "shared_group_size_distribution": {
+      "3442": 1,
+      "2410": 1,
+      "38": 3,
+      "3463": 1,
+      "72": 4,
+      "497": 1,
+      "261": 1,
+      "117": 1,
+      "33": 3,
+      "4": 46,
+      "52": 2,
+      "93": 1,
+      "35": 5,
+      "21": 4,
+      "46": 3,
+      "73": 1,
+      "22": 4,
+      "377": 1,
+      "83": 1,
+      "2352": 1,
+      "473": 1,
+      "187": 1,
+      "25": 6,
+      "2": 338,
+      "1006": 1,
+      "3": 73,
+      "30": 3,
+      "12": 9,
+      "54": 2,
+      "13": 8,
+      "20": 3,
+      "170": 1,
+      "134": 1,
+      "6": 18,
+      "132": 1,
+      "36": 4,
+      "77": 2,
+      "60": 1,
+      "37": 3,
+      "44": 3,
+      "79": 1,
+      "221": 1,
+      "26": 1,
+      "51": 1,
+      "18": 6,
+      "9": 15,
+      "68": 1,
+      "88": 1,
+      "413": 1,
+      "135": 1,
+      "1218": 1,
+      "86": 1,
+      "81": 1,
+      "62": 2,
+      "139": 1,
+      "55": 1,
+      "41": 1,
+      "31": 1,
+      "140": 1,
+      "28": 2,
+      "47": 2,
+      "8": 19,
+      "48": 1,
+      "58": 1,
+      "436": 1,
+      "11": 10,
+      "126": 1,
+      "7": 16,
+      "5": 24,
+      "32": 1,
+      "94": 1,
+      "63": 3,
+      "56": 1,
+      "10": 5,
+      "101": 1,
+      "14": 6,
+      "100": 1,
+      "152": 1,
+      "53": 1,
+      "59": 1,
+      "34": 1,
+      "39": 1,
+      "115": 1,
+      "29": 1,
+      "23": 3,
+      "69": 1,
+      "27": 1,
+      "17": 4,
+      "15": 3,
+      "19": 2,
+      "16": 2,
+      "64": 1,
+      "65": 1,
+      "57": 1,
+      "24": 1
+    },
+    "max_trial_accounts_per_identifier": 3463,
+    "groups_with_new_account_after_previous_trial": 657,
+    "unique_adjacent_account_pairs": 24140,
+    "new_account_after_previous_trial_pairs": 15436,
+    "such_pairs_with_trial_gap_at_most_3days": 11846,
+    "adjacent_trial_gap_days": {
+      "n": 24140,
+      "min": 6.739479166666667e-06,
+      "p25": 0.0539281673119213,
+      "median": 0.2408809059375,
+      "p75": 1.95117009671875,
+      "p90": 10.654444318268606,
+      "max": 398.82923752630785
+    },
+    "os_row_counts_normalized": {
+      "(missing)": 1375295,
+      "android": 885957,
+      "ios": 42279,
+      "windows": 46129,
+      "macos": 3449,
+      "linux": 1625,
+      "androidtv": 22432,
+      "unknown": 2273,
+      "mac os": 440,
+      "windows-10": 1383,
+      "string": 2,
+      "chromium os": 73,
+      "ubuntu": 57,
+      "mac-os-x-15": 61,
+      "windows-8-1": 6,
+      "android-9": 11,
+      "windows-7": 6,
+      "mac-os-x-13": 2
+    },
+    "limitation": "device_identifier can be shared, reset or attached later; devices has no creation time; a match is not proof of one person or of abuse.",
+    "by_identifier_format": [
+      {
+        "IdentifierFormat": "UUID36",
+        "DeviceRows": 67313,
+        "IdentifiersWithTrialAccounts": 4690,
+        "SharedTrialIdentifiers": 193,
+        "TrialAccountsInSharedIdentifiers": 392,
+        "LargestTrialGroup": 12,
+        "LargestAllAccountGroup": 381
+      },
+      {
+        "IdentifierFormat": "other",
+        "DeviceRows": 934865,
+        "IdentifiersWithTrialAccounts": 2232,
+        "SharedTrialIdentifiers": 533,
+        "TrialAccountsInSharedIdentifiers": 19803,
+        "LargestTrialGroup": 3463,
+        "LargestAllAccountGroup": 104881
+      }
+    ],
+    "largest_all_account_group": 104881
+  },
+  "quality": {
+    "all_payment_accounts_exist": true,
+    "raw_private_fields_exported": false,
+    "source_sizes": {
+      "orders": 16808896,
+      "transactions": 80281705,
+      "users": 314330504,
+      "devices": 402963569
+    },
+    "orders_sha256": "86a5e2f03f34ca69d2c60ba98d039a540f7e1620b5e3fe50837bfe0f28694adb",
+    "order_vs_completed_transaction_updated_seconds": {
+      "n": 69686,
+      "min": 0.000408,
+      "p25": 0.001012,
+      "median": 0.0013,
+      "p75": 0.001735,
+      "p90": 0.0026055,
+      "max": 2.210053
+    }
+  },
+  "traffic_feasibility": {
+    "connection_table_fields": [
+      "id",
+      "user_id",
+      "node_id",
+      "subscribe_id",
+      "created_at"
+    ],
+    "advertising_table_fields": [
+      "id",
+      "user_id",
+      "created_at"
+    ],
+    "traffic_bytes_in_these_tables": false,
+    "missing_referenced_tables": [
+      "sub_limit",
+      "proxy_nodes",
+      "dashamail_lists"
+    ],
+    "conclusion": "Connections and ad views do not measure transferred bytes or unserved demand; these tables cannot identify an optimal MB limit."
+  }
+}
